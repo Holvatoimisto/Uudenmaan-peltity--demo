@@ -1,0 +1,9 @@
+export { HomePage } from "./HomePage";
+export { KattoremonttiPage } from "./KattoremonttiPage";
+export { KatonKorjausPage } from "./KatonKorjausPage";
+export { KatonKuntokartoitusPage } from "./KatonKuntokartoitusPage";
+export { ToteutuksetPage } from "./ToteutuksetPage";
+export { YrityksestaPage } from "./YrityksestaPage";
+export { OppaatPage } from "./OppaatPage";
+export { YhteysPage } from "./YhteysPage";
+export { RahoitusPage } from "./RahoitusPage";

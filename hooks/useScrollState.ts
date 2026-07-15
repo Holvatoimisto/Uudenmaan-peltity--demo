@@ -1,0 +1,19 @@
+import { useState, useEffect } from "react";
+
+export function useScrollState(threshold = 20) {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    // Check immediately on mount (handles reload with existing scroll position)
+    setScrolled(window.scrollY > threshold);
+
+    const handleScroll = () => {
+      setScrolled(window.scrollY > threshold);
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, [threshold]);
+
+  return scrolled;
+}
